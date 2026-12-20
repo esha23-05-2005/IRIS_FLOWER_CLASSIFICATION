@@ -1,13 +1,16 @@
 🌸 Iris Flower Classification using Machine Learning
 
 
-## 📌 Project Overview
+
+📌 Project Overview
 
 This project uses **Machine Learning** to classify Iris flowers into three different species using the **Decision Tree Classification** algorithm.
 
 The model predicts the flower species based on four measurements: sepal length, sepal width, petal length, and petal width.
 
-## 📊 Dataset
+
+
+📊 Dataset
 
 The Iris dataset contains 150 flower samples belonging to three species.
 
@@ -17,13 +20,16 @@ The Iris dataset contains 150 flower samples belonging to three species.
 | 🌷 Versicolor | Iris Versicolor |
 | 🌺 Virginica | Iris Virginica |
 
-**Features:**
+
+Features:
 - Sepal Length
 - Sepal Width
 - Petal Length
 - Petal Width
 
-## 🛠️ Technologies Used
+
+
+🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -35,7 +41,9 @@ The Iris dataset contains 150 flower samples belonging to three species.
 | Scikit-learn | Machine Learning |
 | Jupyter Notebook | Development environment |
 
-## 🧠 Machine Learning Algorithm
+
+
+🧠 Machine Learning Algorithm
 
 ### Decision Tree Classifier 🌳
 
@@ -43,9 +51,11 @@ Decision Tree is a supervised Machine Learning algorithm used for classification
 
 It makes decisions using a tree-like structure of conditions and predicts the appropriate Iris flower species.
 
-## ⚙️ Project Workflow
 
-```text
+
+⚙️ Project Workflow
+
+
 Import Libraries
       ↓
 Load Dataset
@@ -65,9 +75,10 @@ Model Training
 Prediction
       ↓
 Model Evaluation
-```
 
-## 🎯 Project Objectives
+
+
+🎯 Project Objectives
 
 - Understand the basics of Machine Learning.
 - Perform data analysis and preprocessing.
@@ -75,13 +86,16 @@ Model Evaluation
 - Implement a Decision Tree Classification model.
 - Predict Iris flower species using measurements.
 
-## 📈 Results
+
+
+📈 Results
 
 The trained Decision Tree model predicts the Iris flower species based on the given input measurements.
-
 The model's performance is evaluated using classification metrics.
 
-## 🚀 How to Run
+
+
+🚀 How to Run
 
 1. Clone or download this repository.
 2. Open the Jupyter Notebook.
@@ -89,23 +103,23 @@ The model's performance is evaluated using classification metrics.
 4. Run all cells sequentially.
 5. View the predictions and model evaluation results.
 
-## 📂 Project Structure
 
-```text
+
+📂 Project Structure
+
 Iris-Flower-Classification/
 │
 ├── IRIS_FLOWER_CLASSIFICATION.ipynb
 │
 └── README.md
-```
 
-## 👩‍💻 Author
 
-**B.E. Electronics and Telecommunication Engineering Student**
 
+👩‍💻 Author
+B.E. Electronics and Telecommunication Engineering Student.
 💡 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
 
----
+
 
 ⭐ If you find this project interesting, don't forget to star the repository!
 
